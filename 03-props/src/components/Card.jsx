@@ -1,17 +1,19 @@
 import React from 'react'
 
-const Card = () => {
+const Card = (props) => {
+    // console.log(props.user , props.Age)
+    
     return (
-        <div>
+        
 
             <div className='card'>
-                <img src="https://images.unsplash.com/photo-1669557389261-ad41d7d4c66a?q=80&w=744&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="" />
-                <h1>Raunak Singh Rajput</h1>
-                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit.</p>
+                <img src={props.img} alt="" />
+                <h2>{props.user},{props.Age}</h2>
+                <p>{props.p}</p>
                 <button>View Profile</button>
             </div>
 
-        </div>
+       
     )
 }
 
